@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Dashboards | Global Health Intelligence</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= Navigation ================= -->
+
+    <button class="toggle" onclick="darkMode()">
+        🌙 Mode
+    </button>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="dashboards.html">Dashboards</a>
+
+        <a href="insights.html">Insights</a>
+
+        <a href="recommendations.html">Recommendations</a>
+
+        <a href="about.html">About</a>
+
+    </nav>
+
+
+    <!-- ================= Hero ================= -->
+
+    <section class="hero">
+
+        <h1>
+            Interactive Global Health Dashboard
+        </h1>
+
+        <p>
+            Explore worldwide health indicators through interactive Power BI dashboards.
+            Analyze life expectancy, healthy life expectancy (HALE), poverty, nutrition,
+            energy consumption and global health trends.
+        </p>
+
+    </section>
+
+
+    <!-- ================= Statistics ================= -->
+
+    <section class="section">
+
+        <h2>Project Statistics</h2>
+
+        <div class="stats">
+
+            <div class="card stat">
+
+                <h3 id="country">0</h3>
+
+                <p>Countries</p>
+
+            </div>
+
+            <div class="card stat">
+
+                <h3 id="dashboard">0</h3>
+
+                <p>Dashboards</p>
+
+            </div>
+
+            <div class="card stat">
+
+                <h3 id="indicator">0</h3>
+
+                <p>Indicators</p>
+
+            </div>
+
+            <div class="card stat">
+
+                <h3>5</h3>
+
+                <p>Data Sources</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= Dashboard Section ================= -->
+
+    <section class="section">
+
+        <h2>
+            Interactive Dashboard
+        </h2>
+
+        <p style="text-align:center; margin-bottom:35px; color:gray;">
+
+            Use the search and category filters to quickly locate dashboards,
+            then interact directly with the embedded Power BI report.
+
+        </p>
+
+
+        <!-- Toolbar -->
+
+        <div class="toolbar">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search dashboard..."
+                onkeyup="filterDashboard()">
+
+            <select
+                id="category"
+                onchange="filterDashboard()">
+
+                <option value="all">All Dashboards</option>
+
+                <option value="health">Health</option>
+
+                <option value="risk">Risk Factors</option>
+
+                <option value="development">Development</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- Dashboard Card -->
+
+        <div
+            class="card dashboard"
+            data-name="global health dashboard"
+            data-category="health">
+
+            <h2>
+                Global Health Intelligence Dashboard
+            </h2>
+
+            <p>
+
+                This interactive dashboard combines multiple datasets from WHO,
+                World Bank, OECD and CIA World Factbook.
+
+                Explore relationships between life expectancy, healthy life expectancy,
+                nutrition, poverty, energy consumption and demographic indicators.
+
+            </p>
+
+            <div style="margin-top:25px; margin-bottom:25px;">
+
+                <a
+                    class="btn"
+                    href="https://app.powerbi.com/view?r=eyJrIjoiYmY5NTllODgtNDY0ZC00NTY3LTgyZjAtZTZiMTgwZGJiYzJjIiwidCI6ImVhZjYyNGM4LWEwYzQtNDE5NS04N2QyLTQ0M2U1ZDc1MTZjZCIsImMiOjh9"
+                    target="_blank">
+
+                    Open Full Dashboard
+
+                </a>
+
+                <a
+                    class="btn"
+                    href="#"
+                    style="margin-left:15px;">
+
+                    Download Report
+
+                </a>
+
+            </div>
+
+            <!-- Power BI -->
+
+
+                        <!-- ================= Power BI Report ================= -->
+
+            <iframe
+                title="Global Health Intelligence Dashboard"
+                width="100%"
+                height="900"
+                src="https://app.powerbi.com/view?r=eyJrIjoiYmY5NTllODgtNDY0ZC00NTY3LTgyZjAtZTZiMTgwZGJiYzJjIiwidCI6ImVhZjYyNGM4LWEwYzQtNDE5NS04N2QyLTQ0M2U1ZDc1MTZjZCIsImMiOjh9"
+                frameborder="0"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= Key Findings ================= -->
+
+    <section class="section">
+
+        <h2>
+            Key Findings
+        </h2>
+
+        <div class="card">
+
+            <ul>
+
+                <li>
+                    Countries with higher life expectancy generally have better healthy life expectancy (HALE).
+                </li>
+
+                <li>
+                    Higher undernourishment is commonly associated with lower life expectancy.
+                </li>
+
+                <li>
+                    Female life expectancy is higher than male life expectancy in most countries.
+                </li>
+
+                <li>
+                    Significant improvements in health indicators have been observed since 2000 in many countries.
+                </li>
+
+                <li>
+                    Poverty and conflict remain major factors affecting population health.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= Recommendations ================= -->
+
+    <section class="section">
+
+        <h2>
+            Recommendations
+        </h2>
+
+        <div class="card">
+
+            <ul>
+
+                <li>
+                    Increase investment in healthcare systems and preventive medicine.
+                </li>
+
+                <li>
+                    Expand nutrition and food security programs in vulnerable regions.
+                </li>
+
+                <li>
+                    Improve access to clean energy and sustainable infrastructure.
+                </li>
+
+                <li>
+                    Support policies that reduce poverty and social inequality.
+                </li>
+
+                <li>
+                    Strengthen international cooperation to improve global health outcomes.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= Project Workflow ================= -->
+
+    <section class="section">
+
+        <h2>
+            Project Workflow
+        </h2>
+
+        <div class="card">
+
+            <div class="workflow">
+
+                <div class="step">
+                    Excel
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    Data Cleaning
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    Pivot Tables
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    Power BI
+                </div>
+
+                <div class="arrow">→</div>
+
+                <div class="step">
+                    Interactive Website
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+        <!-- ================= Footer ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <h2>
+                    Global Health Intelligence
+                </h2>
+
+                <p>
+                    Interactive Data Analysis & Visualization using Power BI
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    📧 salmahossam9205@gmail.com
+                </p>
+
+                <p>
+                    🌐 LinkedIn Profile
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>
+                    Tools Used
+                </h3>
+
+                <p>Excel</p>
+                <p>Power BI</p>
+                <p>HTML</p>
+                <p>CSS</p>
+                <p>JavaScript</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JavaScript ================= -->
+
+    <script>
+
+        function darkMode() {
+
+            document.body.classList.toggle("dark");
+
+        }
+
+    </script>
+
+
+    <script>
+
+        function filterDashboard() {
+
+            let search =
+                document.getElementById("search")
+                .value
+                .toLowerCase();
+
+            let category =
+                document.getElementById("category")
+                .value;
+
+            let cards =
+                document.querySelectorAll(".dashboard");
+
+            cards.forEach(card => {
+
+                let name =
+                    card.dataset.name.toLowerCase();
+
+                let cat =
+                    card.dataset.category;
+
+                let show =
+                    name.includes(search);
+
+                if (category != "all" && cat != category) {
+
+                    show = false;
+
+                }
+
+                card.style.display =
+                    show ? "block" : "none";
+
+            });
+
+        }
+
+    </script>
+
+
+    <script>
+
+        function animate(id, target) {
+
+            let value = 0;
+
+            let element =
+                document.getElementById(id);
+
+            let interval = setInterval(() => {
+
+                value++;
+
+                element.innerText = value;
+
+                if (value >= target) {
+
+                    clearInterval(interval);
+
+                }
+
+            }, 15);
+
+        }
+
+        animate("country", 195);
+
+        animate("dashboard", 6);
+
+        animate("indicator", 30);
+
+    </script>
+
+
+</body>
+
+</html>
+

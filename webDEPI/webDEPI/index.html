@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Global Health Intelligence</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button
+class="toggle"
+
+onclick="darkMode()">
+
+🌙 Mode
+
+</button>
+
+
+<nav>
+<a href="index.html">Home</a>
+<a href="insights.html">Insights</a>
+<a href="recommendations.html">Recommendations</a>
+<a href="about.html">About</a>
+</nav>
+
+<section class="hero">
+
+<h1>
+Global Health Intelligence System
+</h1>
+
+<p>
+Interactive analysis of global health indicators using Power BI.
+</p>
+
+<a class="btn" href="dashboards.html">
+View Dashboards
+</a>
+
+</section>
+
+<section class="section">
+
+<h2>
+Project Statistics
+</h2>
+
+
+<div class="stats">
+
+
+<div class="card stat">
+
+<h3 id="country">
+
+0
+
+</h3>
+
+<p>
+
+Countries
+
+</p>
+
+</div>
+
+
+
+<div class="card stat">
+
+<h3 id="dashboard">
+
+0
+
+</h3>
+
+<p>
+
+Dashboards
+
+</p>
+
+</div>
+
+
+
+<div class="card stat">
+
+<h3 id="indicator">
+
+0
+
+</h3>
+
+<p>
+
+Indicators
+
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+<footer>
+Created by Salma
+</footer>
+
+<script>
+
+function darkMode(){
+
+document
+.body
+.classList
+.toggle("dark");
+
+}
+
+</script>
+
+<script>
+
+function animate(id,target){
+
+let value=0;
+
+let element=
+
+document
+.getElementById(id);
+
+
+let interval=
+
+setInterval(()=>{
+
+
+value++;
+
+
+element.innerText=value;
+
+
+if(
+
+value>=target
+
+){
+
+clearInterval(interval);
+
+}
+
+
+},15);
+
+}
+
+
+
+animate(
+"country",
+195
+);
+
+
+animate(
+"dashboard",
+6
+);
+
+
+animate(
+"indicator",
+30
+);
+
+</script>
+
+<footer class="footer">
+
+<div class="footer-content">
+
+
+<div>
+
+<h2>
+
+Global Health Intelligence
+
+</h2>
+
+<p>
+
+Data Visualization & Health Analysis
+
+</p>
+
+</div>
+
+
+
+<div>
+
+<h3>
+
+Contact
+
+</h3>
+
+<a>
+
+salmahossam9205@gmail.com
+
+</a>
+
+<a>
+
+LinkedIn
+
+</a>
+
+</div>
+
+
+
+<div>
+
+<h3>
+
+Report
+
+</h3>
+
+<a
+class="download"
+
+href="#">
+
+Download Report
+
+</a>
+
+</div>
+
+
+</div>
+
+
+</footer>
+
+</body>
+
+</html>
